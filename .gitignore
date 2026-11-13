@@ -13,6 +13,6 @@ bin/
 .idea/
 *.swp
 
-# OS files
+# OS file
 .DS_Store
 Thumbs.db
